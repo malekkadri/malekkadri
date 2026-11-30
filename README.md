@@ -1,95 +1,82 @@
 <div align="center">
 
-# Hey, I'm Malek Kadri 👋
+<img src="./assets/profile-banner.svg" alt="Malek Kadri — Tech Lead, PHP Software Engineer and Open Source Contributor" width="900" />
 
-**Tech Lead · PHP Software Engineer · Open Source Contributor · Tunisia 🇹🇳**
-
-Currently Tech Lead at [France Expert Isolation](https://franceexpertisolation.fr/)
-
-*Building reliable software, leading technical initiatives, and giving back to the PHP ecosystem.*
+**Tech Lead at [France Expert Isolation](https://franceexpertisolation.fr/) · Based in Tunisia 🇹🇳**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malek-kadri)
-[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malek.kadri100@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/malekkadri)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-6758C8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malek.kadri100@gmail.com)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Contributions-087F72?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Amalekkadri+is%3Apublic)
 
 </div>
 
----
+## About me
 
-### 👋 About me
+I'm a software engineer and Tech Lead with a passion for **PHP, software architecture and open source**. At France Expert Isolation, my focus is building reliable business applications, making pragmatic technical decisions and maintaining high engineering standards.
 
-I'm a software engineer currently working as **Tech Lead at [France Expert Isolation](https://franceexpertisolation.fr/)**, with a strong focus on PHP, backend engineering, software architecture, and building maintainable business applications.
+I enjoy going beyond application development: exploring framework internals, investigating bugs, writing regression tests and collaborating with the developers behind the tools I use every day.
 
-My primary ecosystem is **PHP, Symfony, and Laravel**. I enjoy exploring framework internals, designing reliable APIs, improving code quality, and solving complex engineering problems. As a technical lead, I care about pragmatic architectural decisions, testing, code reviews, and helping teams build software they can confidently maintain.
-
-I'm also an active open-source contributor. I believe contributing to the tools we rely on is one of the best ways to grow as an engineer and give back to the developer community.
-
-### 🌱 Open source contributions
-
-I contribute to projects across the PHP ecosystem, including:
-
-| Project | Areas of interest |
-| --- | --- |
-| [PHP](https://github.com/php) | Language internals, bug fixes, and documentation |
-| [Symfony](https://github.com/symfony/symfony) | Framework components, bug fixes, and developer experience |
-| [Laravel](https://github.com/laravel) | Framework ecosystem, documentation, and AI tooling |
-| [Magento / Adobe Commerce](https://github.com/magento/magento2) | Developer tooling and CLI improvements |
-
-I particularly enjoy investigating edge cases, writing regression tests, reviewing implementation details, and collaborating with maintainers to improve the quality of shared software.
-
-[Explore my public pull requests](https://github.com/pulls?q=is%3Apr+author%3Amalekkadri+is%3Apublic)
-
-### My toolbox 🧰
+## Open source · Giving back to the PHP ecosystem
 
 <div align="center">
 
-**Backend & APIs**
+[![PHP](https://img.shields.io/badge/PHP-Language%20%26%20Internals-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://github.com/php)
+[![Symfony](https://img.shields.io/badge/Symfony-Framework%20Components-171717?style=for-the-badge&logo=symfony&logoColor=white)](https://github.com/symfony/symfony)
+[![Laravel](https://img.shields.io/badge/Laravel-Framework%20Ecosystem-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://github.com/laravel)
 
-<img src="https://skillicons.dev/icons?i=php,laravel,symfony,java,spring&perline=5" alt="PHP, Laravel, Symfony, Java, Spring Boot" />
+</div>
+
+| Project | My contributions & interests |
+| :--- | :--- |
+| **[PHP](https://github.com/php/php-src)** | Language internals, bug fixes and [documentation](https://github.com/php/doc-en) |
+| **[Symfony](https://github.com/symfony/symfony)** | Framework components, regression tests and developer experience |
+| **[Laravel](https://github.com/laravel)** | Framework ecosystem, documentation and AI tooling |
+
+[**Explore my public pull requests →**](https://github.com/pulls?q=is%3Apr+author%3Amalekkadri+is%3Apublic)
+
+## Engineering toolkit
+
+<div align="center">
+
+**Core ecosystem**
+
+<img src="https://skillicons.dev/icons?i=php,symfony,laravel" alt="PHP, Symfony, Laravel" />
+
+**Backend & data**
+
+<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,redis" alt="Java, Spring, PostgreSQL, MySQL, Redis" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,angular,vue&perline=6" alt="TypeScript, JavaScript, React, Next.js, Angular, Vue.js" />
+<img src="https://skillicons.dev/icons?i=ts,js,vue,react,nextjs,angular" alt="TypeScript, JavaScript, Vue, React, Next.js, Angular" />
 
-**Databases**
+**Infrastructure & delivery**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis&perline=3" alt="MySQL, PostgreSQL, Redis" />
-
-**Cloud, DevOps & tools**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,nginx,git,github,linux&perline=8" alt="AWS, Docker, Kubernetes, Jenkins, Nginx, Git, GitHub, Linux" />
-
-**Web & e-commerce**
-
-<img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-<img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,nginx,linux,git,github" alt="AWS, Docker, Kubernetes, Jenkins, Nginx, Linux, Git, GitHub" />
 
 </div>
 
-*Tools change. Curiosity, clear thinking, and attention to detail stay.*
+## Currently focused on
 
-### 🚀 What I'm focused on
+- Deepening my expertise in PHP internals and the Symfony and Laravel ecosystems.
+- Technical leadership, scalable architecture and maintainable systems.
+- Automated testing, performance, reliability and developer experience.
+- Meaningful open-source contributions and continuous learning.
 
-- **PHP & framework internals** — deepening my knowledge of the language, Symfony components, and the Laravel ecosystem.
-- **Technical leadership & architecture** — designing maintainable systems, making pragmatic technical decisions, and encouraging engineering best practices.
-- **Software quality** — automated testing, clean code, performance, reliability, and developer experience.
-- **Open source** — contributing meaningful improvements and learning alongside the wider PHP community.
-- **Cloud & DevOps** — building dependable applications from development through production.
+## Open-source activity
 
-### 🌍 Beyond the editor
+<div align="center">
 
-I'm from **Tunisia 🇹🇳**, curious by nature, and always looking for something new to learn. I enjoy sci-fi, exploring ideas, and the moment when a complicated problem finally clicks.
+<a href="https://github.com/malekkadri"><img src="https://github-readme-activity-graph.vercel.app/graph?username=malekkadri&amp;bg_color=111526&amp;color=a89bff&amp;line=5eead4&amp;point=f5f3ff&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" width="900" /></a>
 
-I like working with people who care about what they build, share what they learn, and aren't afraid to rethink an approach.
+</div>
 
 ---
 
 <div align="center">
 
-**Have an interesting idea or want to talk software?**
+**Always learning. Always building. Always contributing.**
 
-[Let's connect on LinkedIn](https://www.linkedin.com/in/malek-kadri) · [Send me an email](mailto:malek.kadri100@gmail.com)
-
-*Keep learning. Keep building. Keep improving.*
+[Let's connect](https://www.linkedin.com/in/malek-kadri) · [Say hello](mailto:malek.kadri100@gmail.com)
 
 </div>
