@@ -2,9 +2,11 @@
 
 # Hey, I'm Malek Kadri 👋
 
-**Software Engineer · Full-Stack Developer · Tunisia 🇹🇳**
+**Tech Lead · PHP Software Engineer · Open Source Contributor · Tunisia 🇹🇳**
 
-*I love taking an idea from “what if?” to something people can actually use.*
+Currently Tech Lead at [France Expert Isolation](https://franceexpertisolation.fr/)
+
+*Building reliable software, leading technical initiatives, and giving back to the PHP ecosystem.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malek-kadri)
 [![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malek.kadri100@gmail.com)
@@ -14,15 +16,28 @@
 
 ---
 
-### 👋 A little about me
+### 👋 About me
 
-I'm a computer engineer who enjoys the whole journey of building software: understanding the problem, designing the backend, shaping the interface, and getting it into people's hands.
+I'm a software engineer currently working as **Tech Lead at [France Expert Isolation](https://franceexpertisolation.fr/)**, with a strong focus on PHP, backend engineering, software architecture, and building maintainable business applications.
 
-I naturally gravitate toward **backend engineering**, but I don't like stopping at the API. I care about how the product feels, how it performs, and whether it genuinely makes someone's day easier.
+My primary ecosystem is **PHP, Symfony, and Laravel**. I enjoy exploring framework internals, designing reliable APIs, improving code quality, and solving complex engineering problems. As a technical lead, I care about pragmatic architectural decisions, testing, code reviews, and helping teams build software they can confidently maintain.
 
-I've worked across **web platforms, business applications, and e-commerce**. These days, I'm especially interested in **education technology, practical AI, cloud infrastructure, and open source**.
+I'm also an active open-source contributor. I believe contributing to the tools we rely on is one of the best ways to grow as an engineer and give back to the developer community.
 
-> Good software isn't just code that runs. It's something people can rely on.
+### 🌱 Open source contributions
+
+I contribute to projects across the PHP ecosystem, including:
+
+| Project | Areas of interest |
+| --- | --- |
+| [PHP](https://github.com/php) | Language internals, bug fixes, and documentation |
+| [Symfony](https://github.com/symfony/symfony) | Framework components, bug fixes, and developer experience |
+| [Laravel](https://github.com/laravel) | Framework ecosystem, documentation, and AI tooling |
+| [Magento / Adobe Commerce](https://github.com/magento/magento2) | Developer tooling and CLI improvements |
+
+I particularly enjoy investigating edge cases, writing regression tests, reviewing implementation details, and collaborating with maintainers to improve the quality of shared software.
+
+[Explore my public pull requests](https://github.com/pulls?q=is%3Apr+author%3Amalekkadri+is%3Apublic)
 
 ### My toolbox 🧰
 
@@ -53,11 +68,13 @@ I've worked across **web platforms, business applications, and e-commerce**. The
 
 *Tools change. Curiosity, clear thinking, and attention to detail stay.*
 
-### 🚀 What I'm excited about right now
+### 🚀 What I'm focused on
 
-- 📚 **Building learning experiences** — making education more interactive, accessible, and useful through software.
-- ⚙️ **Engineering beyond localhost** — APIs, databases, deployments, and all the little things that make a system dependable.
-- 🌱 **Contributing to open source** — learning from the projects I use and giving something back, one improvement at a time.
+- **PHP & framework internals** — deepening my knowledge of the language, Symfony components, and the Laravel ecosystem.
+- **Technical leadership & architecture** — designing maintainable systems, making pragmatic technical decisions, and encouraging engineering best practices.
+- **Software quality** — automated testing, clean code, performance, reliability, and developer experience.
+- **Open source** — contributing meaningful improvements and learning alongside the wider PHP community.
+- **Cloud & DevOps** — building dependable applications from development through production.
 
 ### 🌍 Beyond the editor
 
