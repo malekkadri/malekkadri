@@ -4,6 +4,7 @@
 
 **Tech Lead at [France Expert Isolation](https://franceexpertisolation.fr/) · Based in Tunisia 🇹🇳**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-malekkadri.me-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://malekkadri.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/malek-kadri)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-6758C8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malek.kadri100@gmail.com)
 [![Open Source](https://img.shields.io/badge/Open%20Source-Contributions-087F72?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pulls?q=is%3Apr+author%3Amalekkadri+is%3Apublic)
@@ -18,19 +19,29 @@ I enjoy going beyond application development: exploring framework internals, inv
 
 ## Open source · Giving back to the PHP ecosystem
 
-<div align="center">
+### [PHP](https://github.com/php/php-src) · Language internals
 
-[![PHP](https://img.shields.io/badge/PHP-Language%20%26%20Internals-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://github.com/php)
-[![Symfony](https://img.shields.io/badge/Symfony-Framework%20Components-171717?style=for-the-badge&logo=symfony&logoColor=white)](https://github.com/symfony/symfony)
-[![Laravel](https://img.shields.io/badge/Laravel-Framework%20Ecosystem-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://github.com/laravel)
+<img src="https://skillicons.dev/icons?i=php" alt="" width="38" align="left" />
 
-</div>
+Language internals, bug fixes and [documentation](https://github.com/php/doc-en).
 
-| Project | My contributions & interests |
-| :--- | :--- |
-| **[PHP](https://github.com/php/php-src)** | Language internals, bug fixes and [documentation](https://github.com/php/doc-en) |
-| **[Symfony](https://github.com/symfony/symfony)** | Framework components, regression tests and developer experience |
-| **[Laravel](https://github.com/laravel)** | Framework ecosystem, documentation and AI tooling |
+<br clear="left" />
+
+### [Symfony](https://github.com/symfony/symfony) · Framework engineering
+
+<img src="https://skillicons.dev/icons?i=symfony" alt="" width="38" align="left" />
+
+Framework components, regression tests and developer experience.
+
+<br clear="left" />
+
+### [Laravel](https://github.com/laravel) · Ecosystem
+
+<img src="https://skillicons.dev/icons?i=laravel" alt="" width="38" align="left" />
+
+Framework ecosystem, documentation and AI tooling.
+
+<br clear="left" />
 
 [**Explore my public pull requests →**](https://github.com/pulls?q=is%3Apr+author%3Amalekkadri+is%3Apublic)
 
@@ -67,7 +78,11 @@ I enjoy going beyond application development: exploring framework internals, inv
 
 <div align="center">
 
-<a href="https://github.com/malekkadri"><img src="https://github-readme-activity-graph.vercel.app/graph?username=malekkadri&amp;bg_color=111526&amp;color=a89bff&amp;line=5eead4&amp;point=f5f3ff&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity graph" width="900" /></a>
+<a href="https://github.com/malekkadri?tab=overview#contributions-calendar"><img src="./assets/public-pr-activity.svg" alt="Daily public pull requests opened in November 2026" width="860" /></a>
+
+[View my live GitHub contribution calendar →](https://github.com/malekkadri?tab=overview#contributions-calendar)
+
+<sub>Local snapshot of public PRs opened, not the full GitHub contribution count.</sub>
 
 </div>
 
@@ -77,6 +92,6 @@ I enjoy going beyond application development: exploring framework internals, inv
 
 **Always learning. Always building. Always contributing.**
 
-[Let's connect](https://www.linkedin.com/in/malek-kadri) · [Say hello](mailto:malek.kadri100@gmail.com)
+[Portfolio](https://malekkadri.me/) · [Let's connect](https://www.linkedin.com/in/malek-kadri) · [Say hello](mailto:malek.kadri100@gmail.com)
 
 </div>
