@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon quiz</title>
+<style>
+body { font-family: Arial, sans-serif; background: #e9e6fb; color: #26223d; padding: 32px; }
+main { max-width: 500px; margin: auto; background: white; padding: 28px; border-radius: 18px; }
+button { background: #5b43be; color: white; padding: 12px 18px; border: 0; border-radius: 8px; margin: 4px; cursor: pointer; }
+#resultat { min-height: 24px; font-weight: bold; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quiz brevet</h1>
+  <p>Combien font 7 × 8 ?</p>
+  <button onclick="verifier(54)">54</button>
+  <button onclick="verifier(56)">56</button>
+  <p id="resultat" aria-live="polite"></p>
+</main>
+<script>
+function verifier(reponse) {
+  const zone = document.getElementById('resultat');
+  if (reponse === 56) {
+    zone.textContent = 'Bravo, bonne réponse !';
+  } else {
+    zone.textContent = 'Essaie encore !';
+  }
+}
+</script>
+</body>
+</html>
