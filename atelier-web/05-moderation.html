@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Simulation de modération</title>
+<style>body{font:16px system-ui;background:#f4f0ff;color:#26223d;max-width:650px;margin:2rem auto;padding:1rem}section{background:white;padding:1rem;margin:1rem 0;border-radius:12px}button,select,textarea{font:inherit;margin:.4rem 0;padding:.5rem}textarea{width:95%;min-height:70px}button{cursor:pointer}li{margin:.5rem 0}</style></head>
+<body><h1>Le circuit d'une fiche</h1><p>Simulation locale : aucun compte, aucune donnée envoyée ou conservée. Le choix du rôle n'est pas une sécurité réelle.</p>
+<label for="role">Rôle fictif</label> <select id="role"><option value="classe">Élève</option><option value="modo">Modératrice</option></select>
+<section><h2>Proposer une fiche</h2><label for="fiche">Texte fictif</label><br><textarea id="fiche">7 × 8 = 56.</textarea><br><button id="proposer">Proposer</button></section>
+<section><h2>En attente</h2><p id="info">Visible uniquement en mode modératrice dans cette simulation.</p><ul id="attente"></ul></section>
+<section><h2>Fiches publiées</h2><ul id="publiees"></ul></section><p id="message" role="status"></p>
+<script>
+const attente=[], publiees=[];
+const role=document.getElementById('role'), fiche=document.getElementById('fiche'), message=document.getElementById('message');
+function afficher(){
+ const liste=document.getElementById('attente'), pub=document.getElementById('publiees');
+ liste.replaceChildren(); pub.replaceChildren();
+ if(role.value==='modo') attente.forEach((texte,i)=>{
+   const li=document.createElement('li');li.textContent=texte+' ';
+   for(const [label,accepter] of [['Valider',true],['Refuser',false]]){
+     const b=document.createElement('button');b.textContent=label;b.addEventListener('click',()=>{
+       if(role.value!=='modo')return;
+       const [t]=attente.splice(i,1);if(accepter)publiees.push(t);afficher();
+     });li.append(b);
+   }liste.append(li);
+ });
+ publiees.forEach(t=>{const li=document.createElement('li');li.textContent=t;pub.append(li);});
+ document.getElementById('proposer').disabled=role.value!=='classe';
+}
+role.addEventListener('change',afficher);
+document.getElementById('proposer').addEventListener('click',()=>{
+ if(role.value!=='classe'||!fiche.value.trim())return;
+ attente.push(fiche.value.trim());message.textContent='Fiche proposée, pas encore publiée.';afficher();
+});afficher();
+</script></body></html>
